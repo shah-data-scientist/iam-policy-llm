@@ -7,7 +7,7 @@ paginate: true
 # IAM Policy Generator
 ## QLoRA Fine-tuned Llama 3.2 3B
 
-**Shahul SHAIK** — Senior IT Audit / AI Governance (CISA, 15 years)
+**Shahul SHAIK** — Senior IT Audit / AI Governance, 15 years · CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026)
 OpenClassrooms Projet 14 — May 2026
 
 ---
@@ -281,10 +281,10 @@ This project bridges **IT Audit domain expertise** and **ML engineering**:
 # Thank You
 
 **Shahul SHAIK**
-Senior IT Audit / AI Governance — CISA, 15 years
+Senior IT Audit / AI Governance — 15 years · CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026)
 
 *OpenClassrooms Projet 14 — AI Engineer programme*
-*Targeting AI Governance / IT Audit roles — Switzerland — Available July 2026*
+*Targeting AI Governance / IT Audit roles — Switzerland*
 
 ---
 

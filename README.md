@@ -231,5 +231,5 @@ python src/train.py \
 
 ## Author
 
-**Shahul SHAIK** — Senior IT Audit / AI Governance (CISA, 15 years)  
-OpenClassrooms Projet 14 — targeting AI Governance roles, Switzerland, July 2026.
+**Shahul SHAIK** — Senior IT Audit / AI Governance, 15 years · CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026)  
+OpenClassrooms Projet 14 — targeting AI Governance roles, Switzerland.

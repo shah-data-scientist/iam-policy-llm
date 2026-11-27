@@ -5,11 +5,11 @@
 OpenClassrooms Projet 14 — a QLoRA fine-tuned Llama 3.2 3B model that generates
 AWS IAM policies from plain-English access control requirements, with NIST SP 800-53
 control mappings. Built as a portfolio project to demonstrate LLM fine-tuning skills
-for AI Governance / IT Audit roles (targeting Switzerland, available July 2026).
+for AI Governance / IT Audit roles (targeting Switzerland).
 
 ## Owner
 
-Shahul SHAIK — Senior IT Audit / AI Governance expert (CISA, 15 years).
+Shahul SHAIK — Senior IT Audit / AI Governance expert, 15 years. CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026).
 This project bridges domain expertise (access control, compliance frameworks) with
 modern ML engineering (QLoRA, instruction tuning, LLM evaluation).
 
